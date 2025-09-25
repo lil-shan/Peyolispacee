@@ -581,7 +581,7 @@ export default function HomePage() {
 
       <section className="py-20 sm:py-40 bg-black will-change-auto transform-gpu" data-section="rooms">
         <div className="container mx-auto px-4 sm:px-8 lg:px-16 xl:px-24">
-          <h2 className="text-3xl sm:text-5xl md:text-6xl font-bold mb-8 pb-12 text-left">
+          <h2 className="text-3xl sm:text-5xl md:text-6xl font-bold mb-8 pb-4 text-left">
             <span className="text-white">Our </span>
             <span className="text-blue-500">Rooms</span>
           </h2>
@@ -682,7 +682,7 @@ export default function HomePage() {
       <section className="py-24 sm:py-40" style={{ backgroundColor: "#130E0E" }} data-section="about-us">
         <div className="container mx-auto px-4 sm:px-8 lg:px-16 xl:px-24">
           <div className="max-w-6xl mx-auto text-left">
-            <h2 className="text-3xl sm:text-5xl md:text-6xl font-bold mb-8 pb-12 text-left">
+            <h2 className="text-3xl sm:text-5xl md:text-6xl font-bold mb-8 pb-4 text-left">
               <span className="text-white">About </span>
               <span className="text-blue-500">Us</span>
             </h2>
@@ -826,7 +826,7 @@ export default function HomePage() {
       <section className="py-40" style={{ backgroundColor: "#130E0E" }}>
         <div className="container mx-auto px-4 sm:px-8 lg:px-16 xl:px-24">
           <div className="max-w-6xl mx-auto">
-            <h2 className="text-3xl sm:text-5xl md:text-6xl font-bold mb-8 pb-12 text-left">
+            <h2 className="text-3xl sm:text-5xl md:text-6xl font-bold mb-8 pb-4 text-left">
               <span className="text-white">Facilities</span>
             </h2>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8 lg:gap-12">
